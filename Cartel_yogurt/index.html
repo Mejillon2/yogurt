@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartel Publicitario - Danonino</title>
+    <link rel="stylesheet" href="./bootstrap/css/bootstrap.min.css">
+    
+    <style>
+        .fondo-danonino {
+            background: linear-gradient(135deg, #d4fc79 0%, #96e6a1 100%);
+            min-height: 100vh;
+        }
+        .color-marca {
+            color: #e60026; 
+        }
+        .bg-marca {
+            background-color: #e60026;
+        }
+        .carrusel-alto {
+            height: 280px;
+        }
+        .img-producto {
+            max-height: 180px;
+            object-fit: contain;
+        }
+    </style>
+</head>
+<body class="fondo-danonino py-5">
+
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-9 col-lg-7">
+                
+                <div class="card border-0 shadow-lg overflow-hidden text-center bg-white rounded-4">
+                    
+                    <div class="py-4 border-bottom border-light">
+                        <h1 class="font-family-serif display-4 fw-bold color-marca mb-0">Danonino</h1>
+                        <p class="text-muted text-uppercase fw-bold font-family-sans-serif small tracking-wider">¡Grande en Nutrición!</p>
+                    </div>
+
+                    <div id="carruselDanonino" class="carousel slide bg-light py-4 carrusel-alto d-flex align-items-center" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            
+                            <div class="carousel-item active" data-bs-interval="3500">
+                                <div class="row align-items-center px-4">
+                                    <div class="col-5">
+
+                                        <img src="danonino_fresa.jpg" alt="Danonino Fresa" class="img-fluid img-producto">
+                                    </div>
+                                    <div class="col-7 text-start">
+                                        <span class="fs-1">💪</span>
+                                        <h3 class="font-family-sans-serif fw-bold text-dark mt-2">Huesos Fuertes</h3>
+                                        <p class="text-secondary font-family-sans-serif mb-0 small">Fortificado con Calcio y Vitamina D que ayudan al crecimiento de tus hijos.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="carousel-item" data-bs-interval="3500">
+                                <div class="row align-items-center px-4">
+                                    <div class="col-5">
+                                        <img src="danonino_fresa.jpg" alt="Danonino Fresa" class="img-fluid img-producto">
+                                    </div>
+                                    <div class="col-7 text-start">
+                                        <span class="fs-1">🍓</span>
+                                        <h3 class="font-family-sans-serif fw-bold text-dark mt-2">Sabor Irresistible</h3>
+                                        <p class="text-secondary font-family-sans-serif mb-0 small">Elaborado con pulpa de fresas seleccionadas que les encanta a los más pequeños.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+
+                            <div class="carousel-item" data-bs-interval="3500">
+                                <div class="row align-items-center px-4">
+                                    <div class="col-5">
+                                        <img src="danonino_fresa.jpg" alt="Danonino Fresa" class="img-fluid img-producto">
+                                    </div>
+                                    <div class="col-7 text-start">
+                                        <span class="fs-1">🥛</span>
+                                        <h3 class="font-family-sans-serif fw-bold text-dark mt-2">Textura Cremosa</h3>
+                                        <p class="text-secondary font-family-sans-serif mb-0 small">Su consistencia tipo queso petit-suisse es única, suave y deliciosa al paladar.</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carruselDanonino" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon bg-secondary rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Anterior</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carruselDanonino" data-bs-slide="next">
+                            <span class="carousel-control-next-icon bg-secondary rounded-circle" aria-hidden="true"></span>
+                            <span class="visually-hidden">Siguiente</span>
+                        </button>
+                    </div>
+
+                    <div class="card-body p-4">
+                        <h4 class="font-family-sans-serif fw-bold mb-3">El aliado diario en su crecimiento</h4>
+                        <p class="card-text text-muted font-family-sans-serif">
+                            Danonino es un producto lácteo fermentado que aporta nutrimentos esenciales ideales para complementar la alimentación diaria de los niños de forma divertida.
+                        </p>
+                        
+                        <hr class="my-4 text-muted">
+
+                        <button class="btn bg-marca text-white fw-bold px-4 py-2 rounded-pill shadow-sm" type="button" data-bs-toggle="collapse" data-bs-target="#seccionIngredientes" aria-expanded="false" aria-controls="seccionIngredientes">
+                            🔍 Ver Ingredientes Seleccionados
+                        </button>
+
+                        <div class="collapse" id="seccionIngredientes">
+                            <div class="card card-body border-0 bg-light mt-3 text-start rounded-3 font-family-monospace small">
+                                <ul class="mb-0 list-unstyled">
+                                    <li>🥛 Leche descremada pasteurizada de vaca</li>
+                                    <li>🍓 12% de preparado de fruta (Fresa)</li>
+                                    <li>🍬 Azúcares añadidos (Jarabe de glucosa)</li>
+                                    <li>🌱 Sólidos de la leche y crema</li>
+                                    <li>🧪 Vitaminas (D3, B12) y Calcio añadido</li>
+                                    <li>🦠 Cultivos lácticos esenciales</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card-footer bg-dark text-white-50 py-3 font-family-sans-serif small border-0">
+                        Cada botecito cuenta para un futuro saludable.
+                    </div>
+
+                </div> 
+
+            </div>
+        </div>
+    </div>
+
+
+    <script src="./bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
